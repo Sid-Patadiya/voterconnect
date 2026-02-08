@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "210186249782",
+    "project_id": "jerrod-seer",
+    "storage_bucket": "jerrod-seer.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210186249782:android:abc67b6b0277844c8b1a97",
+        "android_client_info": {
+          "package_name": "com.sessler2024"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsynWEPFe64vSFVfzuaQj20V211aEGol4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

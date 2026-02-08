@@ -1,0 +1,25 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/RethinkSans-Bold.ttf",
+      "sha1": "067ea31530fabcc9b829961d97b161fc3938b057"
+    },
+    {
+      "path": "src/assets/fonts/RethinkSans-ExtraBold.ttf",
+      "sha1": "bafcc27baf8c65cc8f226c3aeb6c870bc5f5a444"
+    },
+    {
+      "path": "src/assets/fonts/RethinkSans-Medium.ttf",
+      "sha1": "f7466738494b945532f522f88ff0f19f3f8aed2a"
+    },
+    {
+      "path": "src/assets/fonts/RethinkSans-Regular.ttf",
+      "sha1": "b05c6cc73fc4ebef76a9c9faba700c5aa693117f"
+    },
+    {
+      "path": "src/assets/fonts/RethinkSans-SemiBold.ttf",
+      "sha1": "24c6c5528c31d70caea0f49d4eee67fbc37d0277"
+    }
+  ]
+}
